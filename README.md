@@ -1,5 +1,7 @@
 # CozyRex
 
+![](https://github.com/user-attachments/assets/bde09183-7342-440c-8db9-153435b7fb26)
+
 Rex config for organized tabs and parallel work.
 
 ## Features
