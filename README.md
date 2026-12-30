@@ -1,4 +1,4 @@
-# Rested Rex
+# CozyRex
 
 Rex config for organized tabs and parallel work.
 
